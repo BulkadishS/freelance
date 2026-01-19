@@ -1,0 +1,8 @@
+.bg {
+    padding-top: 2rem;
+    min-height: 100vh;
+    max-width: 100%;
+    @media(min-width: 900px)  {
+        max-width: 1000px !important;
+    }
+}

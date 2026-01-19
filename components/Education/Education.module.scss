@@ -1,0 +1,51 @@
+.container {
+    display: grid;
+    grid-template-columns: 1fr;
+    padding-left: 0%;
+
+    @media(min-width: 960px) {
+        gap: 2rem;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+
+}
+
+.card {
+    display: flex;
+    gap: 1rem;
+}
+
+img {
+    width: 50px;
+    @media(min-width: 960px) {
+        width: 100px;
+    }
+}
+
+.name {
+    text-align: start;
+    font-weight: 600;
+    font-size: 25px;
+    line-height: 2rem;
+}
+
+.contentInfo {
+    list-style-type: disc;
+}
+
+.infoBlock {
+    font-size: 20px;
+}
+
+.nameContainer {
+    list-style-type: disc;
+    padding-left: 1rem;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+}
+
+.desc {
+    padding-top: 4px;
+    padding-bottom: 4px;
+}

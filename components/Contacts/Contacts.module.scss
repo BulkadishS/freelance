@@ -1,0 +1,52 @@
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-bottom: 4rem;
+}
+
+.contactBox {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  flex-direction: column;
+  padding-top: 1rem;
+  padding-bottom: 3rem;
+}
+
+h3 {
+  font-size: 25px;
+  @media(min-width: 640px) {
+    font-size: 30px;
+  }
+  @media(min-width: 1200px) {
+    font-size: 35px;
+  }
+}
+
+.ref {
+  font-size: 25px;
+  @media(min-width: 640px) {
+    font-size: 25px;
+  }
+  @media(min-width: 1200px) {
+    font-size: 35px;
+  }
+}
+
+.desc {
+  padding-top: 1rem;
+}
+
+span {
+  padding: 1rem;
+  font-size: 15px;
+  line-height: 2rem;
+}
+
+.line {
+  background-color: black;
+  width: 150px;
+  height: 2px;
+}
